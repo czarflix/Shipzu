@@ -1,0 +1,31 @@
+{
+  "submitted_at_ist": "2025-08-28T15:12:54.967524+05:30",
+  "kpi": {
+    "delivered_percent": 28.16,
+    "rto_percent": 18.33,
+    "orders_at_risk": 26,
+    "drr": 1.429
+  },
+  "rules_thresholds": {
+    "delivered_percent": 85,
+    "rto_percent": 8,
+    "orders_at_risk": 20
+  },
+  "rules_triggers": [
+    {
+      "kpi": "delivered_percent",
+      "actual": 28.16,
+      "target": 85
+    },
+    {
+      "kpi": "rto_percent",
+      "actual": 18.33,
+      "target": 8
+    },
+    {
+      "kpi": "orders_at_risk",
+      "actual": 26,
+      "target": 20
+    }
+  ]
+}
